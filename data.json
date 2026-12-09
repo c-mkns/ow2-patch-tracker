@@ -1,17 +1,1786 @@
 {
-    "version": "Overwatch Retail Patch Notes – November 5, 2026",
-    "date": "November 5, 2026",
+    "version": "Overwatch Retail Patch Notes – December 8, 2026",
+    "date": "December 8, 2026",
     "heroes": [
+        {
+            "name": "D.Mon",
+            "changes": [
+                {
+                    "ability": "Surging Strike",
+                    "note": "Cooldown reduced from 6 to 5 seconds."
+                },
+                {
+                    "ability": "Portable Fusion Repeater",
+                    "note": "Maximum spread reduced from 1.75 to 1.6 degrees."
+                },
+                {
+                    "ability": "Portable Fusion Repeater",
+                    "note": "Spread recovery reduced from 1 second to 0.4 seconds."
+                },
+                {
+                    "ability": "Portable Fusion Repeater",
+                    "note": "Spread recovery rate increased from 1 to 3 degrees per second."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Mech armor reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Pilot health reduced from 175 to 150."
+                },
+                {
+                    "ability": "Plasma Saber",
+                    "note": "Damage reduced from 60 to 50."
+                },
+                {
+                    "ability": "Surging Strike",
+                    "note": "Damage reduced from 70 to 60."
+                },
+                {
+                    "ability": "Limit Break",
+                    "note": "Damage reduced from 125 to 100."
+                },
+                {
+                    "ability": "Limit Break",
+                    "note": "Activation overhealth reduced from 250 to 150."
+                },
+                {
+                    "ability": "Portable Fusion Repeater",
+                    "note": "Maximum spread reduced from 1.75 to 1.6 degrees."
+                },
+                {
+                    "ability": "Portable Fusion Repeater",
+                    "note": "Spread recovery reduced from 1 second to 0.4 seconds."
+                },
+                {
+                    "ability": "Portable Fusion Repeater",
+                    "note": "Spread recovery rate increased from 1 to 3 degrees per second."
+                }
+            ]
+        },
+        {
+            "name": "D.Va",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Extended duration time reduced from 0.5 to 0.4 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Mech base health increased from 250 to 350."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Mech base armor reduced from 300 to 250."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Pilot base health reduced from 175 to 150."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Extended duration per hit reduced from 0.5 to 0.4 seconds."
+                },
+                {
+                    "ability": "Micro Missiles",
+                    "note": "Explosion damage reduced from 5.5 to 5."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Burn damage reduced to 30 (Down from 40)."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Self healing scalar reduced to 10% (Down from 15%)."
+                }
+            ]
+        },
+        {
+            "name": "Doomfist",
+            "changes": [
+                {
+                    "ability": "Hand Cannon",
+                    "note": "Ammo reload time increased from 0.4 to 0.5 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 425 to 400."
+                },
+                {
+                    "ability": "Hand Cannon",
+                    "note": "Ammo reload time increased from 0.4 to 0.5 seconds."
+                },
+                {
+                    "ability": "Seismic Slam",
+                    "note": "Damage reduced from 60 to 50."
+                },
+                {
+                    "ability": "Rocket Punch",
+                    "note": "Maximum impact damage reduced from 75 to 70."
+                },
+                {
+                    "ability": "Rocket Punch",
+                    "note": "Maximum wall slam damage reduced from 40 to 30."
+                },
+                {
+                    "ability": "The Best Defense - Passive",
+                    "note": "Overhealth gain per hit increased from 25 to 30."
+                }
+            ]
+        },
+        {
+            "name": "Hazard",
+            "changes": [
+                {
+                    "ability": "Bonespur",
+                    "note": "Damage per pellet reduced from 7.5 to 7."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base armor reduced from 225 to 175."
+                },
+                {
+                    "ability": "Bonespur",
+                    "note": "Damage per pellet reduced from 7.5 to 7."
+                },
+                {
+                    "ability": "Jagged Wall",
+                    "note": "Cooldown reduced from 15 to 13 seconds."
+                },
+                {
+                    "ability": "Jagged Wall",
+                    "note": "Health reduced from 400 to 350."
+                },
+                {
+                    "ability": "Jagged Wall",
+                    "note": "Damage reduced from 50 to 40."
+                },
+                {
+                    "ability": "Jagged Wall",
+                    "note": "Duration reduced from 5 to 4 second."
+                },
+                {
+                    "ability": "Spike Guard",
+                    "note": "Maximum duration reduced from 4 to 3 seconds."
+                },
+                {
+                    "ability": "Violent Leap",
+                    "note": "Damage reduced from 70 to 60."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Fixed a bug that caused the hit area of Hazard's Violent Leap to be too large."
+                }
+            ]
+        },
+        {
+            "name": "Mauga",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Armor health reduced from 150 to 125."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health increased from 425 to 450. (575 to 600 in Role Queue)"
+                },
+                {
+                    "ability": "Incendiary Chaingun",
+                    "note": "Shots to ignite Tank heroes increased from 10 to 15"
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base armor reduced from 150 to 125."
+                },
+                {
+                    "ability": "Incendiary Chaingun",
+                    "note": "Burning damage per second reduced from 20 to 15."
+                },
+                {
+                    "ability": "Incendiary Chaingun",
+                    "note": "Shots to ignite Tank heroes increased from 10 to 15."
+                },
+                {
+                    "ability": "Cardiac Overdrive",
+                    "note": "Lifesteal reduced from 100% to 80%."
+                },
+                {
+                    "ability": "Cardiac Overdrive",
+                    "note": "Allied lifesteal reduced from 50% to 40%."
+                },
+                {
+                    "ability": "Overrun",
+                    "note": "Stomp damage reduced from 75 to 50."
+                },
+                {
+                    "ability": "Berserker - Passive",
+                    "note": "Overhealth conversion rate reduced from 50% to 40%."
+                }
+            ]
+        },
+        {
+            "name": "Reinhardt",
+            "changes": [
+                {
+                    "ability": "Rocket Hammer",
+                    "note": "Knockback removed."
+                },
+                {
+                    "ability": "Rocket Hammer",
+                    "note": "Damage reduced from 100 to 90."
+                },
+                {
+                    "ability": "Rocket Hammer",
+                    "note": "Knockback removed."
+                },
+                {
+                    "ability": "Fire Strike",
+                    "note": "Damage reduced from 125 to 100."
+                }
+            ]
+        },
+        {
+            "name": "Roadhog",
+            "changes": [
+                {
+                    "ability": "Trash Compactor",
+                    "note": "Explosion horizontal knockback reduced from 8 to 5."
+                },
+                {
+                    "ability": "Trash Compactor",
+                    "note": "Explosion vertical knockback reduced from 7 to 4."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 650 to 600."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Ally healing reduced from 50% to 40%."
+                },
+                {
+                    "ability": "Scrap Gun",
+                    "note": "Total damage per shot reduced from 108 to 86."
+                },
+                {
+                    "ability": "Scrap Gun",
+                    "note": "Inner projectile damage reduced from 40 to 30."
+                },
+                {
+                    "ability": "Scrap Gun",
+                    "note": "Outer projectile damage reduced from 4.25 to 3.5."
+                },
+                {
+                    "ability": "Take a Breather",
+                    "note": "Resource regeneration rate reduced from 12.5 to 10 per second."
+                },
+                {
+                    "ability": "Trash Compactor",
+                    "note": "Cooldown increased from 11 to 13 seconds."
+                },
+                {
+                    "ability": "Trash Compactor",
+                    "note": "Maximum explosion damage reduced from 200 to 170 ."
+                },
+                {
+                    "ability": "Trash Compactor",
+                    "note": "Damage conversion rate reduced from 30% to 25%."
+                },
+                {
+                    "ability": "Trash Compactor",
+                    "note": "Explosion horizontal knockback reduced from 8 to 5."
+                },
+                {
+                    "ability": "Trash Compactor",
+                    "note": "Explosion vertical knockback reduced from 7 to 4."
+                }
+            ]
+        },
+        {
+            "name": "Sigma",
+            "changes": [
+                {
+                    "ability": "Hyperspheres",
+                    "note": "Explosion knockback removed."
+                },
+                {
+                    "ability": "Hyperspheres",
+                    "note": "Explosion damage reduced from 40 to 35."
+                },
+                {
+                    "ability": "Hyperspheres",
+                    "note": "Explosion knockback removed."
+                },
+                {
+                    "ability": "Accretion",
+                    "note": "Impact damage reduced from 80 to 60."
+                }
+            ]
+        },
+        {
+            "name": "Winston",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement bonus per target reduced from 10% to 7%."
+                },
+                {
+                    "ability": "Barrier Projector",
+                    "note": "Cooldown increased from 10 to 11 seconds."
+                },
+                {
+                    "ability": "Barrier Projector",
+                    "note": "Health reduced from 650 to 625."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 325 to 300."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage scaling per bounce reduced from 80%/60% to 75%/50%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement bonus per target reduced from 10% to 7%."
+                },
+                {
+                    "ability": "Tesla Cannon",
+                    "note": "Damage per second reduced from 70 to 65."
+                },
+                {
+                    "ability": "Tesla Cannon - Secondary Fire",
+                    "note": "Damage reduced from 60 to 50."
+                },
+                {
+                    "ability": "Jump Pack",
+                    "note": "Damage reduced from 60 to 50."
+                },
+                {
+                    "ability": "Primal Rage",
+                    "note": "Swing damage reduced from 50 to 40."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Healing reduced to 20 (Down from 30)."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage increased to 100% (Up from 75%)."
+                }
+            ]
+        },
         {
             "name": "Wrecking Ball",
             "changes": [
                 {
-                    "ability": "Grappling Claw",
-                    "note": "Base speed limit for Wrecking Ball while retracting Grappling Claw increased by 15%."
+                    "ability": "General / Base Stats",
+                    "note": "Adaptive Barrier – Major Perk Removed."
                 },
                 {
-                    "ability": "Grappling Claw",
-                    "note": "Allied speed boosts now increase the speed limit for Wrecking Ball while retracting Grappling Claw."
+                    "ability": "General / Base Stats",
+                    "note": "Removed."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Steamroller – Minor -> Major Perk Roll impact bonus damage to Tanks increased from 100% to 125%"
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Roll impact bonus damage to Tanks increased from 100% to 125%"
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Pack Rat – Minor Perk New. Health packs heal for an additional 100 health."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "New."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Health packs heal for an additional 100 health."
+                },
+                {
+                    "ability": "Piledriver",
+                    "note": "Cooldown reduced from 8 to 7 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Adaptive Barrier - Major Perk Removed."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Removed."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Steamroller - Minor -> Major Perk. Roll impact bonus damage to Tanks reduced from 100% to 80%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Roll impact bonus damage to Tanks reduced from 100% to 80%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Pack Rat - Minor Perk New. Health packs heal for an additional 100 health."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "New."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Health packs heal for an additional 100 health."
+                }
+            ]
+        },
+        {
+            "name": "Zarya",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 20% to 15%"
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base shield health reduced from 225 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 20% to 15%."
+                },
+                {
+                    "ability": "Energy",
+                    "note": "Degeneration rate increased from 2 to 2.25 energy per second."
+                }
+            ]
+        },
+        {
+            "name": "Anran",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Cooldown reduction reduced from 1.5 seconds to 1 second."
+                },
+                {
+                    "ability": "Vermillion Ascent",
+                    "note": "Vertical knockback reduced from 10 to 6."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Additional healing per hit reduced from 25 to 15."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Cooldown reduction reduced from 1.5 seconds to 1 second."
+                },
+                {
+                    "ability": "Fan the Flames",
+                    "note": "Impact damage reduced from 6 to 5."
+                },
+                {
+                    "ability": "Dancing Blaze",
+                    "note": "Damage reduced from 50 to 40."
+                },
+                {
+                    "ability": "Dancing Blaze",
+                    "note": "Healing per hit reduced from 25 to 15."
+                },
+                {
+                    "ability": "Vermillion Ascent",
+                    "note": "Explosion damage reduced from 165 to 140."
+                },
+                {
+                    "ability": "Vermillion Ascent",
+                    "note": "Vertical knockback reduced from 10 to 6."
+                }
+            ]
+        },
+        {
+            "name": "Ashe",
+            "changes": [
+                {
+                    "ability": "Coach Gun",
+                    "note": "Enemy knockback reduced from 20 to 16."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "B.O.B.",
+                    "note": "Gun damage reduced from 17 to 14."
+                },
+                {
+                    "ability": "Coach Gun",
+                    "note": "Enemy knockback reduced from 20 to 16."
+                }
+            ]
+        },
+        {
+            "name": "Cassidy",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 60% to 45%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Duration increased from 1.5 to 2 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 60% to 45%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Duration increased from 1.5 to 2 seconds."
+                },
+                {
+                    "ability": "Deadeye",
+                    "note": "Initial damage per second reduced from 150 to 130."
+                },
+                {
+                    "ability": "Deadeye",
+                    "note": "Ramped damage per second reduced from 300 to 260."
+                }
+            ]
+        },
+        {
+            "name": "Echo",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 25% to 20%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 150 to 125."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 25% to 20%."
+                },
+                {
+                    "ability": "Focusing Beam",
+                    "note": "Base damage per second reduced from 75 to 65."
+                }
+            ]
+        },
+        {
+            "name": "Emre",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 20% to 15%."
+                },
+                {
+                    "ability": "Override Protocol",
+                    "note": "Heavy round explosion horizontal knockback reduced from 8 to 5."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 20% to 15%."
+                },
+                {
+                    "ability": "Cyber Frag",
+                    "note": "Explosion damage reduced from 110 to 100."
+                },
+                {
+                    "ability": "Override Protocol",
+                    "note": "Light round explosion damage reduced from 30 to 20."
+                },
+                {
+                    "ability": "Override Protocol",
+                    "note": "Heavy round explosion damage reduced from 140 to 125."
+                },
+                {
+                    "ability": "Override Protocol",
+                    "note": "Heavy round explosion horizontal knockback reduced from 8 to 5."
+                }
+            ]
+        },
+        {
+            "name": "Freja",
+            "changes": [
+                {
+                    "ability": "Take Aim",
+                    "note": "Explosion knockback removed."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Number of bolts refunded reduced from 5 to 4."
+                },
+                {
+                    "ability": "Take Aim",
+                    "note": "Direct hit damage reduced from 35 to 30."
+                },
+                {
+                    "ability": "Take Aim",
+                    "note": "Explosion damage reduced from 75 to 65."
+                },
+                {
+                    "ability": "Take Aim",
+                    "note": "Explosion knockback removed."
+                },
+                {
+                    "ability": "Bola Shot",
+                    "note": "Explosion damage reduced from 100 to 90."
+                },
+                {
+                    "ability": "Bola Shot",
+                    "note": "Damage over time reduced from 75 to 65."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base Take Aim damage reduced to 70 (Down from 75)."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Effectiveness reduced to 50% reduced (Down from 40% reduced)."
+                }
+            ]
+        },
+        {
+            "name": "Junkrat",
+            "changes": [
+                {
+                    "ability": "Frag Launcher",
+                    "note": "Horizontal knockback reduced from 5 to 4."
+                },
+                {
+                    "ability": "Frag Launcher",
+                    "note": "Vertical knockback reduced from 8 to 5."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "Concussion Mine",
+                    "note": "Explosion damage reduced from 120 to 100."
+                },
+                {
+                    "ability": "Frag Launcher",
+                    "note": "Horizontal knockback reduced from 5 to 4."
+                },
+                {
+                    "ability": "Frag Launcher",
+                    "note": "Vertical knockback reduced from 8 to 5."
+                },
+                {
+                    "ability": "Frag Launcher",
+                    "note": "Impact damage reduced from 45 to 40."
+                }
+            ]
+        },
+        {
+            "name": "Mei",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Cooldown increased from 10 to 12 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 25% to 20%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 300 to 250."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage per second reduced from 70 to 60."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Cooldown increased from 10 to 12 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 25% to 20%."
+                },
+                {
+                    "ability": "Endothermic Blaster",
+                    "note": "Secondary fire damage reduced from 85 to 75."
+                }
+            ]
+        },
+        {
+            "name": "Reaper",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "No longer resets Dire Trigger's cooldown upon reloading."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 30% to 20%."
+                },
+                {
+                    "ability": "Dire Triggers",
+                    "note": "Recovery increased from 0.5 to 0.65 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 300 to 250."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "No longer resets Dire Trigger's cooldown upon reloading."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 30% to 20%."
+                },
+                {
+                    "ability": "Death Blossom",
+                    "note": "Damage reduced from 185 to 170 per second."
+                },
+                {
+                    "ability": "Dire Triggers",
+                    "note": "Recovery increased from 0.5 to 0.65 seconds."
+                }
+            ]
+        },
+        {
+            "name": "Shion",
+            "changes": [
+                {
+                    "ability": "Joyride",
+                    "note": "Explosion horizontal knockback reduced from 8 to 6."
+                },
+                {
+                    "ability": "Joyride",
+                    "note": "Explosion vertical knockback reduced from 6 to 4."
+                },
+                {
+                    "ability": "Kira Pistols",
+                    "note": "Damage increased from 35 to 38."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "Kira Pistols",
+                    "note": "Damage increased from 35 to 38."
+                },
+                {
+                    "ability": "Execution",
+                    "note": "Damage per shot reduced from 10 to 9."
+                },
+                {
+                    "ability": "Joyride",
+                    "note": "Explosion damage reduced from 100 to 70."
+                },
+                {
+                    "ability": "Joyride",
+                    "note": "Explosion damage when ground launched reduced from 130 to 100."
+                },
+                {
+                    "ability": "Joyride",
+                    "note": "Explosion horizontal knockback reduced from 8 to 6."
+                },
+                {
+                    "ability": "Joyride",
+                    "note": "Explosion vertical knockback reduced from 6 to 4."
+                },
+                {
+                    "ability": "Satsuriku Spree",
+                    "note": "Maximum damage reduced from 180 to 160."
+                }
+            ]
+        },
+        {
+            "name": "Sierra",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Grapple range bonus reduced from 25% to 20%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Grapple range bonus reduced from 25% to 20%."
+                },
+                {
+                    "ability": "Helix Rifle",
+                    "note": "Damage reduced from 8.5 to 7.5."
+                },
+                {
+                    "ability": "Tremor Charge",
+                    "note": "Outer shockwave damage reduced from 100 to 80."
+                },
+                {
+                    "ability": "Tremor Charge",
+                    "note": "Inner shockwave damage reduced from 60 to 50."
+                },
+                {
+                    "ability": "Trailblazer",
+                    "note": "Damage per explosion reduced from 180 to 150."
+                }
+            ]
+        },
+        {
+            "name": "Sojourn",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Now also increases Power Slide cooldown by 2 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Now also increases Power Slide cooldown by 2 seconds."
+                },
+                {
+                    "ability": "Railgun",
+                    "note": "Secondary fire damage reduced from 120 to 110."
+                },
+                {
+                    "ability": "Disruptor Shot",
+                    "note": "Damage per second reduced from 90 to 75."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage increased to 60% Charged Shot damage (Up from 50%)."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage increased to 85 (Up from 75)."
+                }
+            ]
+        },
+        {
+            "name": "Soldier: 76",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 25% to 20%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Time required to hit maximum speed reduced from 2 to 1.5 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 25% to 20%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Time required to hit maximum speed reduced from 2 to 1.5 seconds."
+                }
+            ]
+        },
+        {
+            "name": "Torbjörn",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 20% to 15%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 175."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 20% to 15%."
+                },
+                {
+                    "ability": "Overload",
+                    "note": "Overhealth reduced from 100 to 75."
+                },
+                {
+                    "ability": "Molten Core",
+                    "note": "Damage per second reduced from 190 to 160."
+                }
+            ]
+        },
+        {
+            "name": "Venture",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Extended distance reduced from 75% to 50%."
+                },
+                {
+                    "ability": "SMART Excavator",
+                    "note": "Explosion knockback removed."
+                },
+                {
+                    "ability": "Burrow",
+                    "note": "Horizontal knockback reduced from 5 to 3."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Extended distance reduced from 75% to 50%."
+                },
+                {
+                    "ability": "SMART Excavator",
+                    "note": "Explosion knockback removed."
+                },
+                {
+                    "ability": "Drill Dash",
+                    "note": "Damage over time reduced from 60 to 45."
+                },
+                {
+                    "ability": "Burrow",
+                    "note": "Maximum damage reduced from 110 to 100."
+                },
+                {
+                    "ability": "Burrow",
+                    "note": "Horizontal knockback reduced from 5 to 3."
+                },
+                {
+                    "ability": "Tectonic Shock",
+                    "note": "Damage reduced from 130 to 115."
+                }
+            ]
+        },
+        {
+            "name": "Ana",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Now requires scoped shots to deal critical damage."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 30% to 25%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage reduced from 45 to 30."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Now requires scoped shots to deal critical damage."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 30% to 25%."
+                },
+                {
+                    "ability": "Biotic Rifle",
+                    "note": "Damage and healing reduced from 75 to 70."
+                }
+            ]
+        },
+        {
+            "name": "Brigitte",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 30% to 25%."
+                },
+                {
+                    "ability": "Repair Pack",
+                    "note": "Cooldown increased from 5 to 6 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 175 to 150."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 30% to 25%."
+                },
+                {
+                    "ability": "Rocket Flail",
+                    "note": "Damage reduced from 45 to 35."
+                },
+                {
+                    "ability": "Repair Pack",
+                    "note": "Cooldown increased from 5 to 6 seconds."
+                },
+                {
+                    "ability": "Inspire",
+                    "note": "Instant heal reduced from 15 to 10."
+                },
+                {
+                    "ability": "Barrier Shield",
+                    "note": "Health reduced from 300 to 250."
+                }
+            ]
+        },
+        {
+            "name": "Doctrine",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage to cooldown conversion rate increased by 33%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "No longer reduces cooldown from healing done."
+                },
+                {
+                    "ability": "Shrouded Momentum",
+                    "note": "Damage reduction reduced from 40% to 30%."
+                },
+                {
+                    "ability": "Shrouded Momentum",
+                    "note": "Duration reduced from 1.75 to 1.5 seconds."
+                },
+                {
+                    "ability": "Shrouded Momentum",
+                    "note": "Cooldown reduced from 10 to 8 seconds."
+                },
+                {
+                    "ability": "Eternal Scepter",
+                    "note": "Damage increased from 55 to 60."
+                },
+                {
+                    "ability": "Deliverance",
+                    "note": "Maximum overhealth reduced from 150 to 100."
+                },
+                {
+                    "ability": "Deliverance",
+                    "note": "Range reduced from 12 to 10 meters."
+                },
+                {
+                    "ability": "Deliverance",
+                    "note": "Spawn distance reduced from 12 to 10 meters."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage conversion rate increased by 33%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "No longer reduces cooldown from healing done."
+                },
+                {
+                    "ability": "Shrouded Momentum",
+                    "note": "Damage reduction reduced from 40% to 30%."
+                },
+                {
+                    "ability": "Shrouded Momentum",
+                    "note": "Duration reduced from 1.75 to 1.5 seconds."
+                },
+                {
+                    "ability": "Shrouded Momentum",
+                    "note": "Cooldown reduced from 10 to 8 seconds."
+                },
+                {
+                    "ability": "Eternal Scepter",
+                    "note": "Healing reduced from 55 to 50."
+                },
+                {
+                    "ability": "Eternal Scepter",
+                    "note": "Infused damage reduced from 80 to 75."
+                },
+                {
+                    "ability": "Eternal Scepter",
+                    "note": "Infused healing reduced from 110 to 100."
+                },
+                {
+                    "ability": "Invigorating Drones",
+                    "note": "Healing reduced from 20 to 10."
+                },
+                {
+                    "ability": "Deliverance",
+                    "note": "Maximum overhealth reduced from 150 to 100."
+                },
+                {
+                    "ability": "Deliverance",
+                    "note": "Range reduced from 12 to 10 meters."
+                },
+                {
+                    "ability": "Deliverance",
+                    "note": "Spawn distance reduced from 12 to 10 meters."
+                }
+            ]
+        },
+        {
+            "name": "Illari",
+            "changes": [
+                {
+                    "ability": "Solar Rifle",
+                    "note": "Secondary fire healing per second reduced from 115 to 100."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "Solar Rifle",
+                    "note": "Primary fire damage reduced from 75 to 65."
+                },
+                {
+                    "ability": "Solar Rifle",
+                    "note": "Secondary fire healing per second reduced from 115 to 100."
+                },
+                {
+                    "ability": "Captive Sun",
+                    "note": "Sunstruck explosion damage reduced from 160 to 140."
+                }
+            ]
+        },
+        {
+            "name": "Jetpack Cat",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Fuel conversion rate reduced from 15% to 12%"
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 200 to 175."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Fuel conversion rate reduced from 15% to 12%."
+                },
+                {
+                    "ability": "Biotic Pawjectiles",
+                    "note": "Damage and healing per projectile reduced from 4 to 3.5."
+                },
+                {
+                    "ability": "Purr",
+                    "note": "Healing per pulse reduced from 30 to 20."
+                }
+            ]
+        },
+        {
+            "name": "Juno",
+            "changes": [
+                {
+                    "ability": "Pulsar Torpedoes",
+                    "note": "Minimum lock on time increased from 0.35 to 0.5 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base shield health reduced from 150 to 125."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Cooldown reduction per enemy hit reduced from 1 to 0.75 seconds."
+                },
+                {
+                    "ability": "Mediblaster",
+                    "note": "Damage reduced from 7.5 to 6."
+                },
+                {
+                    "ability": "Pulsar Torpedoes",
+                    "note": "Impact healing reduced from 85 to 70."
+                },
+                {
+                    "ability": "Pulsar Torpedoes",
+                    "note": "Impact damage reduced from 85 to 70."
+                },
+                {
+                    "ability": "Pulsar Torpedoes",
+                    "note": "Minimum lock on time increased from 0.35 to 0.5 seconds."
+                }
+            ]
+        },
+        {
+            "name": "Kiriko",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 30% to 25%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 30% to 25%."
+                },
+                {
+                    "ability": "Kunai",
+                    "note": "Damage reduced from 60 to 50."
+                },
+                {
+                    "ability": "Protection Suzu",
+                    "note": "Healing reduced from 80 to 60."
+                }
+            ]
+        },
+        {
+            "name": "Lifeweaver",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Bonus distance reduced from 30% to 20%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 200 to 150."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Bonus distance reduced from 30% to 20%."
+                },
+                {
+                    "ability": "Healing Blossom",
+                    "note": "Maximum heal reduced from 90 to 75."
+                },
+                {
+                    "ability": "Thorn Volley",
+                    "note": "Damage reduced from 6 to 5.5."
+                },
+                {
+                    "ability": "Tree of Life",
+                    "note": "Duration reduced from 15 to 12 seconds."
+                },
+                {
+                    "ability": "Tree of Life",
+                    "note": "Instant healing reduced from 150 to 125."
+                },
+                {
+                    "ability": "Tree of Life",
+                    "note": "Healing per pulse reduced from 90 to 75."
+                }
+            ]
+        },
+        {
+            "name": "Mercy",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Bonus range reduced from 30% to 20%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Bonus range reduced from 30% to 20%."
+                },
+                {
+                    "ability": "Caduceus Staff",
+                    "note": "Healing per second reduced from 55 to 50."
+                },
+                {
+                    "ability": "Flash Heal",
+                    "note": "Healing reduced from 60 to 50."
+                }
+            ]
+        },
+        {
+            "name": "Mizuki",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed bonus reduced from 20% to 15%."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Healing increase per bounce reduced from 10 to 5."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Movement speed reduced from 20% to 15%."
+                },
+                {
+                    "ability": "Spirit Glaive",
+                    "note": "Impact damage reduced from 30 to 25."
+                },
+                {
+                    "ability": "Healing Kasa",
+                    "note": "Healing per bounce reduced from 90/70/50/30 to 80/60/40/20."
+                },
+                {
+                    "ability": "Remedy Aura",
+                    "note": "Maximum healing reduced from 18 to 15 health per second."
+                }
+            ]
+        },
+        {
+            "name": "Moira",
+            "changes": [
+                {
+                    "ability": "Fade",
+                    "note": "Cooldown increased from 6 to 7 seconds."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "Biotic Orb",
+                    "note": "Damage per second reduced from 60 to 50."
+                },
+                {
+                    "ability": "Biotic Orb",
+                    "note": "Healing per second reduced from 75 to 65."
+                },
+                {
+                    "ability": "Biotic Orb",
+                    "note": "Maximum damage per orb reduced from 250 to 200."
+                },
+                {
+                    "ability": "Biotic Orb",
+                    "note": "Maximum healing per orb reduced from 300 to 250."
+                },
+                {
+                    "ability": "Biotic Grasp",
+                    "note": "Healing per second reduced from 80 to 70."
+                },
+                {
+                    "ability": "Biotic Grasp",
+                    "note": "Damage per second reduced from 65 to 50."
+                },
+                {
+                    "ability": "Fade",
+                    "note": "Cooldown increased from 6 to 7 seconds."
+                }
+            ]
+        },
+        {
+            "name": "Sombra",
+            "changes": [
+                {
+                    "ability": "Hotfix",
+                    "note": "Healing rate increased from 25 to 30 health per second."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "Machine Pistol",
+                    "note": "Damage per shot reduced from 6.5 to 6."
+                },
+                {
+                    "ability": "Hotfix",
+                    "note": "Total healing reduced from 175 to 150."
+                },
+                {
+                    "ability": "Hotfix",
+                    "note": "Instant heal reduced from 65 to 50."
+                },
+                {
+                    "ability": "Hotfix",
+                    "note": "Healing rate increased from 25 to 30 health per second."
+                },
+                {
+                    "ability": "Cyberspace",
+                    "note": "Damage per second reduced from 25 to 20."
+                },
+                {
+                    "ability": "Cyberspace",
+                    "note": "Healing per second reduced from 30 to 25."
+                }
+            ]
+        },
+        {
+            "name": "Wuyang",
+            "changes": [
+                {
+                    "ability": "Xuanwu Staff",
+                    "note": "Projectile explosion knockback removed."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "Xuanwu Staff",
+                    "note": "Charged splash damage reduced from 60 to 50."
+                },
+                {
+                    "ability": "Xuanwu Staff",
+                    "note": "Amped beam healing per second reduced from 75 to 70."
+                },
+                {
+                    "ability": "Xuanwu Staff",
+                    "note": "Projectile explosion knockback removed."
+                },
+                {
+                    "ability": "Guardian Wave",
+                    "note": "Healing reduced from 80 to 60."
+                },
+                {
+                    "ability": "Guardian Wave",
+                    "note": "Damage reduced from 80 to 60."
+                }
+            ]
+        },
+        {
+            "name": "Domina",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base shield health reduced from 375 to 325."
+                },
+                {
+                    "ability": "Barrier Array",
+                    "note": "Cooldown reduced from 17 to 15 seconds."
+                },
+                {
+                    "ability": "Barrier Array",
+                    "note": "Duration reduced from 8 to 7 seconds."
+                },
+                {
+                    "ability": "Reconstruction - Passive",
+                    "note": "Ability lifesteal reduced from 100% to 70%."
+                },
+                {
+                    "ability": "Crystal Charge",
+                    "note": "Cooldown increased from 7 to 8 seconds."
+                },
+                {
+                    "ability": "Crystal Charge",
+                    "note": "Explosion damage reduced from 100 to 80."
+                },
+                {
+                    "ability": "Photon Magnum",
+                    "note": "Beam damage reduced from 60 to 50."
+                }
+            ]
+        },
+        {
+            "name": "Junker Queen",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 500 to 450."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Additional impact damage reduced from 30 to 20."
+                },
+                {
+                    "ability": "Commanding Shout",
+                    "note": "Cooldown reduced from 13 to 12 seconds."
+                },
+                {
+                    "ability": "Commanding Shout",
+                    "note": "Overhealth reduced from 200 to 150."
+                },
+                {
+                    "ability": "Commanding Shout",
+                    "note": "Ally overhealth reduced from 75 to 50."
+                },
+                {
+                    "ability": "Carnage",
+                    "note": "Impact damage reduced from 105 to 95."
+                },
+                {
+                    "ability": "Rampage",
+                    "note": "Wound damage reduced from 90 to 70."
+                }
+            ]
+        },
+        {
+            "name": "Orisa",
+            "changes": [
+                {
+                    "ability": "Augmented Fusion Driver",
+                    "note": "Damage reduced from 14 to 13."
+                },
+                {
+                    "ability": "Energy Javelin",
+                    "note": "Base impact damage reduced from 70 to 50."
+                },
+                {
+                    "ability": "Fortify",
+                    "note": "No longer grants Overhealth when activated."
+                },
+                {
+                    "ability": "Terra Surge",
+                    "note": "Maximum damage reduced from 500 to 400."
+                }
+            ]
+        },
+        {
+            "name": "Ramattra",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 350 to 300."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Healing per second reduced from 100 to 75."
+                },
+                {
+                    "ability": "Pummel",
+                    "note": "Damage reduced from 65 to 60."
+                },
+                {
+                    "ability": "Nemesis Form",
+                    "note": "Bonus armor reduced from 225 to 175."
+                },
+                {
+                    "ability": "Void Barrier",
+                    "note": "Cooldown reduced from 16 to 13 seconds."
+                },
+                {
+                    "ability": "Void Barrier",
+                    "note": "Duration reduced from 4 to 3 seconds."
+                },
+                {
+                    "ability": "Void Barrier",
+                    "note": "Health reduced from 1000 to 800."
+                },
+                {
+                    "ability": "Ravenous Vortex",
+                    "note": "Explosion damage reduced from 30 to 10."
+                },
+                {
+                    "ability": "Annihilation",
+                    "note": "Damage per second reduced from 35 to 30."
+                }
+            ]
+        },
+        {
+            "name": "Bastion",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Explosion damage reduced from 90 to 80."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Impact damage reduced from 50 to 40."
+                },
+                {
+                    "ability": "A-36 Tactical Grenade",
+                    "note": "Explosion damage reduced from 100 to 90."
+                },
+                {
+                    "ability": "Configuration: Artillery",
+                    "note": "Explosion damage reduced from 250 to 200."
+                }
+            ]
+        },
+        {
+            "name": "Genji",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage reduced from 25 to 15."
+                },
+                {
+                    "ability": "Swift Strike",
+                    "note": "Damage reduced from 60 to 50."
+                },
+                {
+                    "ability": "Dragonblade",
+                    "note": "Damage reduced from 100 to 90."
+                }
+            ]
+        },
+        {
+            "name": "Hanzo",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "Storm Arrows",
+                    "note": "Damage reduced from 75 to 70."
+                },
+                {
+                    "ability": "Dragonstrike",
+                    "note": "Damage per second reduced from 400 to 300."
+                }
+            ]
+        },
+        {
+            "name": "Pharah",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Explosion damage reduced from 30 to 15."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Mini-rocket damage reduced from 30 to 20."
+                }
+            ]
+        },
+        {
+            "name": "Symmetra",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 125 to 100."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base shield health reduced from 150 to 125."
+                },
+                {
+                    "ability": "Secondary Fire",
+                    "note": "Impact damage reduced from 50 to 40."
+                }
+            ]
+        },
+        {
+            "name": "Tracer",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 175 to 150."
+                }
+            ]
+        },
+        {
+            "name": "Vendetta",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 200 to 175."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Damage reduced from 30 to 25."
+                },
+                {
+                    "ability": "Palatine Fang",
+                    "note": "Swing damage reduced from 45 to 40."
+                },
+                {
+                    "ability": "Palatine Fang",
+                    "note": "Overhead strike damage reduced from 120 to 100."
+                },
+                {
+                    "ability": "Whirlwind Dash",
+                    "note": "Damage reduced from 70 to 55."
+                }
+            ]
+        },
+        {
+            "name": "Widowmaker",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                }
+            ]
+        },
+        {
+            "name": "Baptiste",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 250 to 200."
+                },
+                {
+                    "ability": "Biotic Launcher",
+                    "note": "Damage reduced from 25 to 23."
+                },
+                {
+                    "ability": "Biotic Launcher",
+                    "note": "Healing explosion reduced from 60 to 50."
+                },
+                {
+                    "ability": "Regenerative Burst",
+                    "note": "Instant healing reduced from 50 to 40."
+                },
+                {
+                    "ability": "Regenerative Burst",
+                    "note": "Healing over time reduced from 50 to 40."
+                }
+            ]
+        },
+        {
+            "name": "Lúcio",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 225 to 200."
+                },
+                {
+                    "ability": "Sonic Amplifier",
+                    "note": "Damage per projectile reduced from 22 to 20."
+                },
+                {
+                    "ability": "Crossfade",
+                    "note": "Healing reduced from 18 to 15."
+                }
+            ]
+        },
+        {
+            "name": "Zenyatta",
+            "changes": [
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 75 to 50."
+                },
+                {
+                    "ability": "General / Base Stats",
+                    "note": "Base shield health reduced from 175 to 150."
+                },
+                {
+                    "ability": "Orb of Destruction",
+                    "note": "Damage reduced from 50 to 45."
+                },
+                {
+                    "ability": "Transcendence",
+                    "note": "Healing reduced from 400 to 300."
                 }
             ]
         }
