@@ -1,64 +1,22 @@
 {
-    "version": "Overwatch Retail Patch Notes – December 18, 2026",
-    "date": "December 18, 2026",
+    "version": "Overwatch Retail Patch Notes – December 8, 2026 – Addendum",
+    "date": "December 23, 2026",
     "heroes": [
         {
-            "name": "D.Va",
+            "name": "Orisa",
             "changes": [
                 {
-                    "ability": "General / Base Stats",
-                    "note": "Mech base health reduced from 350 to 325. Total health reduced from 600 to 575."
-                },
-                {
-                    "ability": "General / Base Stats",
-                    "note": "Total health reduced from 600 to 575."
-                },
-                {
-                    "ability": "Fusion Cannons",
-                    "note": "Damage per pellet reduced from 2 to 1.8."
+                    "ability": "Javelin Spin",
+                    "note": "Initial knockback on contact reduced from 18 to 12."
                 }
             ]
         },
         {
-            "name": "Domina",
+            "name": "D.Mon",
             "changes": [
                 {
                     "ability": "General / Base Stats",
-                    "note": "Shield health increased from 325 to 350. Total health increased from 425 to 450."
-                },
-                {
-                    "ability": "General / Base Stats",
-                    "note": "Total health increased from 425 to 450."
-                },
-                {
-                    "ability": "Barrier Array",
-                    "note": "Barrier health per segment reduced from 225 to 200."
-                }
-            ]
-        },
-        {
-            "name": "Doomfist",
-            "changes": [
-                {
-                    "ability": "Hand Cannon",
-                    "note": "Damage per pellet reduced from 5 to 4.5."
-                }
-            ]
-        },
-        {
-            "name": "Junker Queen",
-            "changes": [
-                {
-                    "ability": "Scattergun",
-                    "note": "Damage per pellet reduced from 8 to 7.5."
-                },
-                {
-                    "ability": "Carnage",
-                    "note": "Cooldown increased from 7 to 9 seconds."
-                },
-                {
-                    "ability": "Carnage",
-                    "note": "Cooldown increased from 7 to 9 seconds."
+                    "note": "Base health reduced from 275 to 250."
                 }
             ]
         },
@@ -66,21 +24,25 @@
             "name": "Reinhardt",
             "changes": [
                 {
-                    "ability": "Barrier Field",
-                    "note": "Regeneration rate reduced from 180 to 150."
+                    "ability": "General / Base Stats",
+                    "note": "Base health reduced from 325 to 300."
                 }
             ]
         },
         {
-            "name": "Roadhog",
+            "name": "Wrecking Ball",
             "changes": [
                 {
-                    "ability": "Take a Breather",
-                    "note": "Resource drain rate reduced from 50 to 33."
+                    "ability": "Adaptive Shield",
+                    "note": "Duration decreased from 7 to 6 seconds."
                 },
                 {
-                    "ability": "Take a Breather",
-                    "note": "Total healing reduced from 400 to 350."
+                    "ability": "Piledriver",
+                    "note": "Cooldown reduced from 10 to 8 seconds."
+                },
+                {
+                    "ability": "Roll",
+                    "note": "Fireball damage decreased from 60 to 50."
                 }
             ]
         },
@@ -88,30 +50,8 @@
             "name": "Anran",
             "changes": [
                 {
-                    "ability": "Fan the Flames",
-                    "note": "Impact damage increased from 5 to 5.5."
-                },
-                {
-                    "ability": "Dancing Blaze",
-                    "note": "Healing per subsequent hit increased from 15 to 20."
-                }
-            ]
-        },
-        {
-            "name": "Ashe",
-            "changes": [
-                {
-                    "ability": "Dynamite",
-                    "note": "Damage over time reduced from 100 to 90."
-                }
-            ]
-        },
-        {
-            "name": "Bastion",
-            "changes": [
-                {
-                    "ability": "Configuration: Assault",
-                    "note": "Damage reduced from 12 to 11."
+                    "ability": "Vermillion Ascent",
+                    "note": "Minimum explosion damage decreased from 90 to 65."
                 }
             ]
         },
@@ -119,88 +59,26 @@
             "name": "Junkrat",
             "changes": [
                 {
-                    "ability": "Frag Launcher",
-                    "note": "Explosion damage reduced from 80 to 70."
+                    "ability": "Concussion Mine",
+                    "note": "Minimum explosion damage reduced from 55 to 50."
                 }
             ]
         },
         {
-            "name": "Pharah",
+            "name": "Venture",
             "changes": [
                 {
-                    "ability": "Rocket Launcher",
-                    "note": "Explosion damage reduced from 80 to 70."
+                    "ability": "Burrow",
+                    "note": "Minimum damage reduced from 55 to 50."
                 }
             ]
         },
         {
-            "name": "Sierra",
+            "name": "Illari",
             "changes": [
                 {
-                    "ability": "Helix Rifle",
-                    "note": "Damage increased from 7.5 to 8."
-                }
-            ]
-        },
-        {
-            "name": "Torbjörn",
-            "changes": [
-                {
-                    "ability": "Rivet Gun",
-                    "note": "Primary Fire damage reduced from 70 to 65."
-                },
-                {
-                    "ability": "Deploy Turret",
-                    "note": "Damage reduced from 12 to 11."
-                }
-            ]
-        },
-        {
-            "name": "Tracer",
-            "changes": [
-                {
-                    "ability": "Pulse Pistols",
-                    "note": "Damage reduced from 5.75 to 5.5."
-                }
-            ]
-        },
-        {
-            "name": "Widowmaker",
-            "changes": [
-                {
-                    "ability": "General / Base Stats",
-                    "note": "Base health reduced from 200 to 175."
-                },
-                {
-                    "ability": "Venom Mine",
-                    "note": "Total damage reduced from 125 to 100."
-                }
-            ]
-        },
-        {
-            "name": "Juno",
-            "changes": [
-                {
-                    "ability": "Orbital Ray",
-                    "note": "Damage boost reduced from 30% to 25%."
-                }
-            ]
-        },
-        {
-            "name": "Mizuki",
-            "changes": [
-                {
-                    "ability": "Healing Kasa",
-                    "note": "Healing per bounce increased from 80/60/40/20 to 85/65/45/25."
-                }
-            ]
-        },
-        {
-            "name": "Sombra",
-            "changes": [
-                {
-                    "ability": "Hotfix",
-                    "note": "Duration reduced from 12 to 10 seconds."
+                    "ability": "Solar Rifle",
+                    "note": "Minimum damage decreased from 25 to 15."
                 }
             ]
         }
